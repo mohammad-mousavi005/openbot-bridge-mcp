@@ -91,4 +91,4 @@ Cline asks for permission per tool call — choose **Allow always** for
 
 ## License
 
-MIT (add your name/year if you publish under it).
+MIT — see [LICENSE](LICENSE).
