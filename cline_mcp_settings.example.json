@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "openbot": {
+      "command": "python",
+      "args": ["C:/absolute/path/to/openbot_bridge_mcp.py"],
+      "disabled": false
+    }
+  }
+}
